@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>No Stresss</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-dark" data-scene="dawn">
+  <a class="skip-link" href="#home">Перейти к содержанию</a>
+  <header class="site-header" role="banner">
+    <div class="logo" aria-label="No Stresss">◎ <span>No Stresss</span></div>
+    <nav class="site-nav" aria-label="Главная навигация">
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list">☰</button>
+      <ul id="nav-list">
+        <li><a href="#home" data-section="home" data-i18n="nav.home">Home</a></li>
+        <li><a href="#how" data-section="how" data-i18n="nav.how">How</a></li>
+        <li><a href="#practice" data-section="practice" data-i18n="nav.practice">Practice</a></li>
+        <li><a href="#rituals" data-section="rituals" data-i18n="nav.rituals">Rituals</a></li>
+        <li><a href="#journey" data-section="journey" data-i18n="nav.journey">Journey</a></li>
+        <li><a href="#analytics" data-section="analytics" data-i18n="nav.analytics">Analytics</a></li>
+        <li><a href="#about" data-section="about" data-i18n="nav.about">About</a></li>
+      </ul>
+    </nav>
+    <div class="header-controls">
+      <div class="language-switch" role="group" aria-label="Language">
+        <button type="button" data-lang="ru" class="active">RU</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+      <div class="theme-switch" role="group" aria-label="Theme">
+        <button type="button" data-theme="dark" class="active" data-i18n="toggle.night">Night</button>
+        <button type="button" data-theme="light" data-i18n="toggle.day">Day</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="scene section" aria-labelledby="home-title">
+      <div class="content">
+        <h1 id="home-title" data-i18n="hero.title">Ты не обязан быть в порядке, чтобы быть собой.</h1>
+        <p class="subtitle" data-i18n="hero.subtitle">No Stresss — пространство, где эмоции становятся ясностью.</p>
+        <div class="cta-group">
+          <a class="btn primary" href="#practice" data-i18n="hero.cta_enter">Войти в состояние</a>
+          <a class="btn ghost" href="#how" data-i18n="hero.cta_how">Как это работает</a>
+        </div>
+        <div class="promise" data-i18n="hero.promise">Ты не обязан быть в порядке, чтобы быть собой. Здесь технологии учатся дышать вместе с человеком.</div>
+      </div>
+      <aside class="scene-selector" aria-label="Сцены тишины">
+        <h2 data-i18n="scene.title">Сцены тишины</h2>
+        <div class="scene-buttons">
+          <button type="button" data-scene="dawn" class="active" data-i18n="scene.dawn">Утро</button>
+          <button type="button" data-scene="rain" data-i18n="scene.rain">Дождь</button>
+          <button type="button" data-scene="gallery" data-i18n="scene.gallery">Музей</button>
+          <button type="button" data-scene="after" data-i18n="scene.after">Послесловие</button>
+        </div>
+      </aside>
+    </section>
+
+    <section id="how" class="section" aria-labelledby="how-title">
+      <div class="content narrow">
+        <h2 id="how-title" data-i18n="how.title">Как это работает</h2>
+        <p data-i18n="how.manifest">Присутствие — назвать факт без оценки. Регуляция — вернуть опору телу, вниманию или мысли. Смысл — увидеть, где ум сгущает краски, и сказать себе мягче. Ритуалы — маленькие жесты утра и вечера, чтобы день звучал теплее.</p>
+        <div class="axes">
+          <article>
+            <h3 data-i18n="axes.presence">Присутствие</h3>
+            <p data-i18n="axes.presence_body">Присутствие — назвать факт без оценки.</p>
+          </article>
+          <article>
+            <h3 data-i18n="axes.regulation">Регуляция</h3>
+            <p data-i18n="axes.regulation_body">Регуляция — вернуть опору телу, вниманию или мысли.</p>
+          </article>
+          <article>
+            <h3 data-i18n="axes.meaning">Смысл</h3>
+            <p data-i18n="axes.meaning_body">Смысл — увидеть, где ум сгущает краски, и сказать себе мягче.</p>
+          </article>
+          <article>
+            <h3 data-i18n="axes.rituals">Ритуалы</h3>
+            <p data-i18n="axes.rituals_body">Ритуалы — маленькие жесты утра и вечера, чтобы день звучал теплее.</p>
+          </article>
+        </div>
+        <div class="acef-map">
+          <h3 data-i18n="how.acef_title">A–C–E–F</h3>
+          <ul>
+            <li data-i18n="how.acef_a">A — Осознать факт.</li>
+            <li data-i18n="how.acef_c">C — Увидеть мысль.</li>
+            <li data-i18n="how.acef_e">E — Переосмыслить.</li>
+            <li data-i18n="how.acef_f">F — Шаг ≤ 2 минуты.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="practice" class="section" aria-labelledby="practice-title">
+      <div class="content wide">
+        <header class="section-header">
+          <h2 id="practice-title" data-i18n="practice.title">Практика</h2>
+          <p data-i18n="practice.subtitle">Быстрый вход и четыре оси возвращения к себе.</p>
+        </header>
+        <div class="practice-body">
+          <form id="quick-entry" aria-describedby="quick-entry-note">
+            <h3 data-i18n="practice.quick">Быстрый вход</h3>
+            <label for="mood-slider" data-i18n="practice.temperature">Эмоциональная температура 0–100</label>
+            <input type="range" id="mood-slider" min="0" max="100" value="50" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+            <div class="temperature-label" aria-live="polite"></div>
+            <label for="fact-line" data-i18n="practice.fact">Факт одной строкой</label>
+            <input id="fact-line" type="text" data-i18n-ph="practice.fact_ph" placeholder="Назови факт" autocomplete="off">
+            <div class="quick-actions">
+              <button type="submit" class="btn primary" data-i18n="practice.save">Сохранить</button>
+              <button type="button" id="open-care" class="btn ghost" data-i18n="practice.care">Рекомендации</button>
+            </div>
+            <p id="quick-entry-note" class="note" data-i18n="practice.note">После сохранения система мягко подберёт ось дня.</p>
+          </form>
+
+          <div class="accordion" id="acef">
+            <details>
+              <summary><span>A</span><span data-i18n="practice.a_title">Назови то, что можно увидеть камерой.</span></summary>
+              <textarea id="field-a" data-i18n-ph="practice.a_ph" placeholder="Опиши то, что камера увидела бы без комментариев"></textarea>
+            </details>
+            <details>
+              <summary><span>C</span><span data-i18n="practice.c_title">Какая история сейчас звучит внутри?</span></summary>
+              <textarea id="field-c" data-i18n-ph="practice.c_ph" placeholder="Какая история звучит?"></textarea>
+              <label for="distortion-select" data-i18n="practice.distortion_label">Что делает мысль более жёсткой?</label>
+              <select id="distortion-select"></select>
+            </details>
+            <details>
+              <summary><span>E</span><span data-i18n="practice.e_title">Скажи себе на 1% мягче и честнее.</span></summary>
+              <div class="tone-chips" role="group" aria-label="Тон поддержки">
+                <button type="button" data-tone="therapist" class="chip" data-i18n="practice.tone_therapist">Терапевт</button>
+                <button type="button" data-tone="friend" class="chip" data-i18n="practice.tone_friend">Друг</button>
+                <button type="button" data-tone="mentor" class="chip" data-i18n="practice.tone_mentor">Наставник</button>
+              </div>
+              <textarea id="field-e" data-i18n-ph="practice.e_ph" placeholder="Как прозвучало бы мягче и честнее?"></textarea>
+              <div class="reframe-suggestions" aria-live="polite"></div>
+            </details>
+            <details>
+              <summary><span>F</span><span data-i18n="practice.f_title">Что можно сделать за 2 минуты, чтобы стало легче?</span></summary>
+              <input id="field-f" type="text" data-i18n-ph="practice.f_ph" placeholder="Запиши мягкий шаг">
+              <div class="axis-presets" aria-live="polite"></div>
+            </details>
+            <button class="btn primary" id="complete-acef" data-i18n="practice.complete">Завершить</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="rituals" class="section" aria-labelledby="rituals-title">
+      <div class="content wide">
+        <h2 id="rituals-title" data-i18n="rituals.title">Ритуалы</h2>
+        <div class="ritual-grid">
+          <article>
+            <h3 data-i18n="rituals.morning">Утро</h3>
+            <p data-i18n="rituals.morning_body">Куда направляешь внимание сегодня?</p>
+          </article>
+          <article>
+            <h3 data-i18n="rituals.evening">Вечер</h3>
+            <p data-i18n="rituals.evening_body">Что отпустишь, чтобы уснуть теплее?</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="journey" class="section" aria-labelledby="journey-title">
+      <div class="content wide">
+        <div class="section-header">
+          <h2 id="journey-title" data-i18n="journey.title">Лента состояния</h2>
+          <p data-i18n="journey.subtitle">Покой часто приходил после короткого шага.</p>
+        </div>
+        <div class="journey-controls" role="group" aria-label="Фильтр записей">
+          <button type="button" data-filter="all" class="active" data-i18n="journey.filter_all">Все</button>
+          <button type="button" data-filter="full" data-i18n="journey.filter_full">Полные</button>
+          <button type="button" data-filter="lite" data-i18n="journey.filter_lite">Короткие</button>
+        </div>
+        <div id="journey-list" class="journey-list" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="analytics" class="section" aria-labelledby="analytics-title">
+      <div class="content wide">
+        <h2 id="analytics-title" data-i18n="analytics.title">Аналитика</h2>
+        <div class="analytics-grid">
+          <div class="panel waves">
+            <h3 data-i18n="analytics.waves">Температура недели</h3>
+            <canvas id="waves-chart" width="480" height="220" role="img" aria-label="График температуры"></canvas>
+            <p class="insight" id="waves-insight"></p>
+          </div>
+          <div class="panel symmetry">
+            <h3 data-i18n="analytics.symmetry">Баланс дня</h3>
+            <svg id="symmetry-chart" width="220" height="220" role="img" aria-label="Радиальный индикатор"></svg>
+            <p class="insight" id="symmetry-insight"></p>
+          </div>
+          <div class="panel aura">
+            <h3 data-i18n="analytics.aura">Частые ловушки мыслей</h3>
+            <div id="aura-chart" class="aura-chart" role="img" aria-label="Частота искажений"></div>
+            <p class="insight" id="aura-insight"></p>
+          </div>
+          <div class="panel year">
+            <h3 data-i18n="analytics.year">Год волнами</h3>
+            <div id="year-grid" class="year-grid" role="img" aria-label="Календарь температуры"></div>
+            <p class="insight" id="year-insight"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="content wide">
+        <h2 id="about-title" data-i18n="about.title">О системе</h2>
+        <p data-i18n="about.body">Основано на когнитивном переосмыслении и мягкой поведенческой поддержке. Приватность — локальная по умолчанию. Мы храним не ваши данные. Мы храним доверие.</p>
+        <div class="about-grid">
+          <article>
+            <h3 data-i18n="about.reappraisal">Переосмысление</h3>
+            <p data-i18n="about.reappraisal_body">Мягкие подсказки помогают увидеть мысль и назвать её иначе.</p>
+          </article>
+          <article>
+            <h3 data-i18n="about.jit">JIT-поддержка</h3>
+            <p data-i18n="about.jit_body">Приглашения присутствия приходят в нужный момент, без давления.</p>
+          </article>
+          <article>
+            <h3 data-i18n="about.hrv">HRV вдохновение</h3>
+            <p data-i18n="about.hrv_body">Темп интерфейса создаёт пространство для дыхания и вариабельности.</p>
+          </article>
+        </div>
+        <div class="distortions" aria-labelledby="distortion-title">
+          <h3 id="distortion-title" data-i18n="distortions.title">Справочник искажений</h3>
+          <div id="distortion-list"></div>
+        </div>
+        <div class="privacy">
+          <h3 data-i18n="about.privacy_title">Приватность</h3>
+          <p data-i18n="about.privacy_body">Система работает офлайн. Твои записи — с тобой.</p>
+          <div class="export-import">
+            <button type="button" id="export-data" class="btn ghost" data-i18n="about.export">Экспорт данных</button>
+            <label class="btn ghost file-label">
+              <input type="file" id="import-file" accept="application/json" hidden>
+              <span data-i18n="about.import">Импортировать</span>
+            </label>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p data-i18n="footer.note">Открой index.html в браузере, когда захочешь вернуться к тишине.</p>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" hidden></div>
+
+  <dialog id="care-modal" class="modal" aria-labelledby="care-title">
+    <form method="dialog">
+      <h2 id="care-title" data-i18n="modal.care_title">Рекомендации и поддержка</h2>
+      <div id="care-cards" class="modal-cards"></div>
+      <div class="modal-actions">
+        <button value="close" class="btn primary" data-i18n="modal.close">Закрыть</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="entry-modal" class="modal" aria-labelledby="entry-title">
+    <form method="dialog">
+      <h2 id="entry-title" data-i18n="modal.entry_title">Просмотр записи</h2>
+      <div id="entry-content"></div>
+      <div class="modal-actions">
+        <button id="duplicate-entry" type="button" class="btn ghost" data-i18n="modal.duplicate">Дублировать в сегодня</button>
+        <button value="close" class="btn primary" data-i18n="modal.close">Закрыть</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="import-modal" class="modal" aria-labelledby="import-title">
+    <form method="dialog">
+      <h2 id="import-title" data-i18n="modal.import_title">Импорт данных</h2>
+      <p data-i18n="modal.import_body">Файлы объединяются по дате. Текущие записи останутся, если новее.</p>
+      <div class="modal-actions">
+        <button value="cancel" class="btn ghost" data-i18n="modal.cancel">Отмена</button>
+        <button id="confirm-import" value="confirm" class="btn primary" data-i18n="modal.confirm">Подтвердить</button>
+      </div>
+    </form>
+  </dialog>
+
+  <audio id="tone-player" preload="auto" hidden>
+    <source src="" type="audio/wav">
+  </audio>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
